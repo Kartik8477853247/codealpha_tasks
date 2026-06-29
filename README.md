@@ -5,6 +5,7 @@ This project contains data analysis tasks using python.
 -Pandas
 -jupyter Notebook
 -Data Visualization
+-VS Code
 ## Files 
 -IMDB Dataset.csv
 -task2_EDA.ipynb
